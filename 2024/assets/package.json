@@ -91,7 +91,7 @@
     "util-deprecate": "^1.0.2",
     "wrappy": "^1.0.2",
     "yallist": "^4.0.0",
-    "yauzl": "^2.10.0"
+    "yauzl": "^3.2.1"
   },
   "devDependencies": {
     "electron": "^11.5.0",

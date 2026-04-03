@@ -94,7 +94,7 @@
     "yauzl": "^2.10.0"
   },
   "devDependencies": {
-    "electron": "^11.5.0",
+    "electron": "^39.8.4",
     "electron-packager": "^17.1.2"
   },
   "description": ""
